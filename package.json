@@ -1,0 +1,45 @@
+{
+  "name": "consumeragain",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 5008",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "watch": "node ./server.dev.js"
+  },
+  "dependencies": {
+    "@ant-design/icons": "^4.7.0",
+    "@mapbox/rehype-prism": "^0.8.0",
+    "@reduxjs/toolkit": "^1.6.2",
+    "@wipsie/ui": "^1.0.161",
+    "classnames": "^2.3.1",
+    "gray-matter": "^4.0.3",
+    "next": "12.0.3",
+    "next-mdx-remote": "^3.0.7",
+    "nookies": "^2.5.2",
+    "nprogress": "^0.2.0",
+    "react": "17.0.2",
+    "react-dom": "17.0.2",
+    "react-feather": "^2.0.9",
+    "react-redux": "^7.2.6",
+    "redux": "^4.1.2",
+    "redux-logger": "^3.0.6",
+    "redux-persist": "^6.0.0",
+    "redux-thunk": "^2.4.0",
+    "remark-autolink-headings": "^7.0.1",
+    "remark-slug": "^7.0.1",
+    "slugify": "^1.6.2"
+  },
+  "devDependencies": {
+    "@types/nookies": "^2.0.3",
+    "@types/nprogress": "^0.2.0",
+    "@types/react": "^17.0.34",
+    "dotenv": "^16.0.0",
+    "eslint": "7.32.0",
+    "eslint-config-next": "12.0.3",
+    "i": "^0.3.7",
+    "node-watch": "^0.7.3",
+    "typescript": "^4.4.4"
+  }
+}
